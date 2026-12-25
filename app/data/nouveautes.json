@@ -1,0 +1,138 @@
+{
+  "versionCode": 20006,
+  "versionName": "2.0.6",
+  "notes": {
+    "fr": [
+      "iPhone : l'animation de l'étoile du sapin ne revient plus à chaque ouverture.",
+      "iPhone : la photo d'un ami s'affiche dès la première fois que tu reçois sa carte."
+    ],
+    "en": [
+      "iPhone: the tree star animation no longer comes back every time you open the app.",
+      "iPhone: a friend's photo now shows the first time you receive their card."
+    ]
+  },
+  "history": [
+    {
+      "versionCode": 20006,
+      "versionName": "2.0.6",
+      "notes": {
+        "fr": [
+          "iPhone : l'animation de l'étoile du sapin ne revient plus à chaque ouverture.",
+          "iPhone : la photo d'un ami s'affiche dès la première fois que tu reçois sa carte."
+        ],
+        "en": [
+          "iPhone: the tree star animation no longer comes back every time you open the app.",
+          "iPhone: a friend's photo now shows the first time you receive their card."
+        ]
+      }
+    },
+    {
+      "versionCode": 20005,
+      "versionName": "2.0.5",
+      "notes": {
+        "fr": [
+          "Widgets Android : nouveau style, comme dans l'app. Ceux que tu as déjà posés changent tout seuls.",
+          "Nouveau widget « Prochaine séance » : les photos de tes exercices et le bouton pour démarrer.",
+          "Widget Boss : il montre aussi ton boss d'hiver."
+        ],
+        "en": [
+          "Android widgets: new look, same as in the app. The ones already on your Home Screen change by themselves.",
+          "New \"Next workout\" widget: photos of your exercises and the start button.",
+          "Boss widget: it also shows your winter boss."
+        ]
+      }
+    },
+    {
+      "versionCode": 20004,
+      "versionName": "2.0.4",
+      "notes": {
+        "fr": [
+          "Boss d'hiver : chaque kilo soulevé enlève 1 PV. Toutes tes séries comptent, plus besoin de battre ton record.",
+          "Tes séances déjà faites contre le boss en cours comptent, celles d'aujourd'hui aussi."
+        ],
+        "en": [
+          "Winter bosses: every kilo lifted takes 1 HP. All your sets count, no need to beat your record anymore.",
+          "Workouts already done against the current boss count, including today's."
+        ]
+      }
+    },
+    {
+      "versionCode": 20003,
+      "versionName": "2.0.3",
+      "notes": {
+        "fr": [
+          "Photo de profil : touche-la dans ton profil de chasseur ou dans Réglages pour la changer ou la retirer."
+        ],
+        "en": [
+          "Profile photo: tap it in your hunter profile or in Settings to change or remove it."
+        ]
+      }
+    },
+    {
+      "versionCode": 20002,
+      "versionName": "2.0.2",
+      "notes": {
+        "fr": [
+          "Nouveau tutoriel, avec les vrais écrans de la 2.0 (Réglages > Aide).",
+          "Stats : compare ton équilibre avec toi il y a 1 mois, 3 mois, 6 mois ou 1 an.",
+          "Images plus nettes, cartes en relief et bas de page plus doux.",
+          "Boss d'hiver : le nouvel exercice est pris en compte tout de suite."
+        ],
+        "en": [
+          "New tutorial, with the real 2.0 screens (Settings > Help).",
+          "Stats: compare your balance with 1 month, 3 months, 6 months or 1 year ago.",
+          "Sharper images, raised cards and a softer bottom of the page.",
+          "Winter bosses: the new exercise counts right away."
+        ]
+      }
+    },
+    {
+      "versionCode": 20001,
+      "versionName": "2.0.1",
+      "notes": {
+        "fr": [
+          "L'étoile du sapin se gagne uniquement avec les 17 décorations."
+        ],
+        "en": [
+          "The tree star is now earned only with all 17 decorations."
+        ]
+      }
+    },
+    {
+      "versionCode": 20000,
+      "versionName": "2.0.0",
+      "notes": {
+        "fr": [
+          "Nouvelle interface : toutes les pages sont redessinées.",
+          "Carte de chasseur : elle évolue avec ton rang.",
+          "Ami(e)s : tes amis en liste, leur carte en un appui.",
+          "Fin de séance : ton XP, tes records, tes muscles qui montent.",
+          "Fêtes de fin d'année : 2 décorations par séance, le 24, le 25 et le 31."
+        ],
+        "en": [
+          "New interface: every page has been redesigned.",
+          "Hunter card: it evolves with your rank.",
+          "Friends: your friends in a list, their card one tap away.",
+          "End of workout: your XP, your records, your muscles leveling up.",
+          "Holiday season: 2 decorations per workout on Dec 24, 25 and 31."
+        ]
+      }
+    },
+    {
+      "versionCode": 28,
+      "versionName": "1.0.28",
+      "notes": {
+        "fr": [
+          "Tes exercices perso partent complets avec ta carte d'ami : photos, muscles secondaires et technique.",
+          "Fiche d'un exercice : l'animation départ / arrivée tout en haut, et les muscles secondaires sous le muscle principal.",
+          "L'animation montre toute la photo, sans zoom, en séance comme dans la fiche."
+        ],
+        "en": [
+          "Your custom exercises now travel complete with your friend card: photos, secondary muscles and technique.",
+          "Exercise page: the start / end animation right at the top, and secondary muscles under the main muscle.",
+          "The animation shows the whole photo, no zoom, during a workout and on the exercise page."
+        ]
+      }
+    }
+  ]
+}
