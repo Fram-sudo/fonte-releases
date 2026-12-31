@@ -1,0 +1,128 @@
+{
+  "versionCode": 20010,
+  "versionName": "2.0.10",
+  "notes": {
+    "fr": [
+      "Le texte du badge Hiver 2026 ne dit plus « Offert le 1er décembre », mais « Décembre 2026 »."
+    ],
+    "en": [
+      "The Winter 2026 badge text no longer says \"Given on Dec 1\", but \"December 2026\"."
+    ]
+  },
+  "history": [
+    {
+      "versionCode": 20010,
+      "versionName": "2.0.10",
+      "notes": {
+        "fr": [
+          "Le texte du badge Hiver 2026 ne dit plus « Offert le 1er décembre », mais « Décembre 2026 »."
+        ],
+        "en": [
+          "The Winter 2026 badge text no longer says \"Given on Dec 1\", but \"December 2026\"."
+        ]
+      }
+    },
+    {
+      "versionCode": 20009,
+      "versionName": "2.0.9",
+      "notes": {
+        "fr": [
+          "Le badge Hiver 2026 montre bien son étoile, même si tu as coupé les effets de saison."
+        ],
+        "en": [
+          "The Winter 2026 badge now shows its star even if you turned seasonal effects off."
+        ]
+      }
+    },
+    {
+      "versionCode": 20008,
+      "versionName": "2.0.8",
+      "notes": {
+        "fr": [
+          "Cadeau de fin d'année : Framana t'offre toutes les décorations qui manquaient à ton sapin, l'étoile et le badge Hiver 2026.",
+          "C'est uniquement pour cette fois. Le badge Hiver 2026 ne sera plus donné à partir du 1er janvier.",
+          "Les badges d'événement ont leur animation, qui te montre où les retrouver."
+        ],
+        "en": [
+          "Year-end gift: Framana gives you every decoration your tree was missing, the star and the Winter 2026 badge.",
+          "This time only. The Winter 2026 badge won't be given anymore from January 1.",
+          "Event badges now have their own animation, which shows you where to find them."
+        ]
+      }
+    },
+    {
+      "versionCode": 20007,
+      "versionName": "2.0.7",
+      "notes": {
+        "fr": [
+          "L'étoile du sapin se gagne maintenant en 12 séances au lieu de 17. Tes séances de décembre déjà faites comptent.",
+          "Toutes les 3 séances, tu gagnes une décoration de plus.",
+          "Un cadeau de Framana t'attend à l'ouverture.",
+          "Android : le bouton Retour ferme aussi les animations des fêtes."
+        ],
+        "en": [
+          "The tree star now takes 12 workouts instead of 17. Workouts already done in December count.",
+          "Every 3rd workout gives one more decoration.",
+          "A gift from Framana is waiting for you when you open the app.",
+          "Android: the Back button now closes the holiday animations too."
+        ]
+      }
+    },
+    {
+      "versionCode": 20006,
+      "versionName": "2.0.6",
+      "notes": {
+        "fr": [
+          "iPhone : l'animation de l'étoile du sapin ne revient plus à chaque ouverture.",
+          "iPhone : la photo d'un ami s'affiche dès la première fois que tu reçois sa carte."
+        ],
+        "en": [
+          "iPhone: the tree star animation no longer comes back every time you open the app.",
+          "iPhone: a friend's photo now shows the first time you receive their card."
+        ]
+      }
+    },
+    {
+      "versionCode": 20005,
+      "versionName": "2.0.5",
+      "notes": {
+        "fr": [
+          "Widgets Android : nouveau style, comme dans l'app. Ceux que tu as déjà posés changent tout seuls.",
+          "Nouveau widget « Prochaine séance » : les photos de tes exercices et le bouton pour démarrer.",
+          "Widget Boss : il montre aussi ton boss d'hiver."
+        ],
+        "en": [
+          "Android widgets: new look, same as in the app. The ones already on your Home Screen change by themselves.",
+          "New \"Next workout\" widget: photos of your exercises and the start button.",
+          "Boss widget: it also shows your winter boss."
+        ]
+      }
+    },
+    {
+      "versionCode": 20004,
+      "versionName": "2.0.4",
+      "notes": {
+        "fr": [
+          "Boss d'hiver : chaque kilo soulevé enlève 1 PV. Toutes tes séries comptent, plus besoin de battre ton record.",
+          "Tes séances déjà faites contre le boss en cours comptent, celles d'aujourd'hui aussi."
+        ],
+        "en": [
+          "Winter bosses: every kilo lifted takes 1 HP. All your sets count, no need to beat your record anymore.",
+          "Workouts already done against the current boss count, including today's."
+        ]
+      }
+    },
+    {
+      "versionCode": 20003,
+      "versionName": "2.0.3",
+      "notes": {
+        "fr": [
+          "Photo de profil : touche-la dans ton profil de chasseur ou dans Réglages pour la changer ou la retirer."
+        ],
+        "en": [
+          "Profile photo: tap it in your hunter profile or in Settings to change or remove it."
+        ]
+      }
+    }
+  ]
+}
